@@ -1,0 +1,27 @@
+# Laundry Login Page
+
+## Description
+This is a simple Laundry Login Page created using HTML and CSS. It includes a modern login form with a laundry-themed image.
+
+## Features
+- Responsive Login Page
+- Email Input
+- Password Input
+- Forgot Password Link
+- Login Button
+- Register Now Link
+- Clean and Modern UI
+
+## Technologies Used
+- HTML5
+- CSS3
+
+## Project Structure
+```
+index.html
+style.css
+images/
+```
+
+## Author
+Ashish Kumar
